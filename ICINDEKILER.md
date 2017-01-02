@@ -1,1 +1,6 @@
-dfgfgd
+1...... AMAC    
+
+2...... GEREKSINIMLER
+
+3...... PROJE KAPSAMI
+3.1       

@@ -1,6 +1,6 @@
 ### WebStatsWithNodejs
 
-Bu döküman WebStatsWithNodejs projesi dahilinde bilgi vermek amacıyla hazırlanmıştır.
+Bu döküman WebStatsWithNodejs projesine ait tüm bilgileri içermektedir.
 
 
 
